@@ -1,0 +1,175 @@
+:root {
+    --black: #000;
+    --backgroundSize: 500px;
+}
+
+body {
+    background-color: #000;
+    background-image: url(assets/background.png);
+    image-rendering: crisp-edges;
+    background-size: var(--backgroundSize);
+    animation: movingBackground 30s linear infinite;
+    /* overflow-y: hidden;
+    overflow-x: hidden; */
+}
+
+a {
+    text-decoration: none;
+}
+
+@keyframes movingBackground {
+    from { background-position: 0 0; }
+    to { background-position: var(--backgroundSize) var(--backgroundSize); }
+}
+
+.modal {
+    animation: float 10s cubic-bezier(.5,.25,.5,1) infinite;
+    animation-delay: -5s;
+    display: inline-flex;
+    image-rendering: optimizeSpeed;
+    width: 0;
+    height: 0;
+    position: absolute;
+    scale: 350%;
+    left: 50%;
+    top: 50%;
+    -webkit-transform: translate(-50%, -50%);
+    transform: translate(-50%, -50%);
+    justify-content: center;
+    align-items: center;
+
+    -webkit-user-drag: none;
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
+@media (max-width: 1122px) {
+    .modal {
+        scale: 336%;
+    }
+}
+
+@media (max-width: 1080px) {
+    .modal {
+        scale: 280%;
+    }
+}
+
+@media (max-width: 900px) {
+    .modal {
+        scale: 249%;
+    }
+}
+
+@media (max-width: 800px) {
+    .modal {
+        scale: 239%;
+    }
+}
+
+@media (max-width: 768px) {
+    .modal {
+        scale: 224%;
+    }
+}
+
+@media (max-width: 720px) {
+    .modal {
+        scale: 217%;
+    }
+}
+
+@media (max-width: 700px) {
+    .modal {
+        scale: 187%;
+    }
+}
+
+@media (max-width: 600px) {
+    .modal {
+        scale: 155%;
+    }
+}
+
+@media (max-width: 500px) {
+    .modal {
+        scale: 155%;
+    }
+}
+
+.container_left {
+    float: left;
+}
+
+.container_avatar {
+    position: relative;
+    background-image: url(assets/avatar_night.png);
+    image-rendering: crisp-edges;
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.container_right {
+    float: right;
+}
+
+.container_avatar, .container_showcase, .showcase_video, .container_bio, .container_links, .container_stuff_by_blond {
+    margin: 0px 2px;
+}
+
+.showcase_video {
+    display: block;
+    z-index: 0;
+}
+
+.container_showcase {
+    position: absolute;
+    bottom: -68.66px;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(4px); }
+    50% { transform: translateY(-4px); }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(4px); }
+    50% { transform: translateY(-4px); }
+}
+
+@keyframes hover {
+    0%, 100% { filter: brightness(1); }
+    50% { filter: brightness(1.75); }
+}
+
+.icon {
+    position: relative;
+    display: inline-block;
+    padding: 4px 0px 0px 0px;
+
+    &:hover {
+        animation: hover 1s cubic-bezier(.5,.25,.5,1) infinite;
+        animation-delay: 0s;
+    }
+}
+
+.icon.animated {
+    animation: bounce 0.75s cubic-bezier(.5,.25,.5,1) 0.73;
+    animation-delay: -0.1875s;
+}
+
+.container_links {
+    display: block;
+    background-image: url(assets/container_links.png);
+    background-repeat: no-repeat;
+    padding: 0px 0px 4px 4px;
+}
+
+.container_stuff_by_blond {
+    display: block;
+    background-image: url(assets/container_stuff_by_blond.png);
+    background-repeat: no-repeat;
+    padding: 0px 0px 4px 32px;
+}
