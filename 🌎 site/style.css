@@ -121,12 +121,14 @@ a {
 
 .showcase_video {
     display: block;
+    scale: 99.9%;
     z-index: 0;
 }
 
 .container_showcase {
     position: absolute;
-    bottom: -68.66px;
+    pointer-events: none;
+    bottom: -68.5px;
 }
 
 @keyframes bounce {
