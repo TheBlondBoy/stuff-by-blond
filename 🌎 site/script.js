@@ -10,7 +10,7 @@ document.onreadystatechange = function() {
 
     const d = new Date();
     let hour = d.getHours();
-    if (hour > 6 && hour < 18) {
+    if (hour >= 6 && hour < 18) {
         document.getElementById('container_avatar').style.backgroundImage="url(assets/avatar_day.png)";
     }
 }
