@@ -119,16 +119,37 @@ a {
     margin: 0px 2px;
 }
 
-.showcase_video {
-    display: block;
-    scale: 99.9%;
-    z-index: 0;
-}
-
-.container_showcase {
+.container_showcase, .container_showcase_bg {
+    z-index: 1;
     position: absolute;
     pointer-events: none;
     bottom: -68.5px;
+}
+
+.showcase_video {
+    z-index: 0;
+    display: block;
+    scale: 99.9%;
+}
+
+.loading {
+    z-index: -1;
+    position: absolute;
+    image-rendering: optimizeSpeed;
+    pointer-events: none;
+    left: -96px;
+    bottom: -137px;
+    scale: 15%;
+    opacity: 5%;
+}
+
+.container_showcase_bg {
+    z-index: -2;
+    height: 161px;
+    margin: 4px 2px;
+    background: black;
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 @keyframes bounce {
